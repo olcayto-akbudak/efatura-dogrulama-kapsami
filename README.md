@@ -117,6 +117,13 @@ reports/
   mutasyon_sonuclari.csv, ozet.json, figures/
 ```
 
+## İlgili çalışmalar
+
+- [UBL XML iş kuralı motoru](https://github.com/olcayto-akbudak/ubl-business-rule-engine)
+- [Fatura gönderiminde toparlanma](https://github.com/olcayto-akbudak/invoice-outbox-recovery)
+- [Fatura olay kaydı ve replay](https://github.com/olcayto-akbudak/invoice-event-replay)
+- Not: [e-Fatura XML doğrulaması hangi hataları yakalar?](https://olcayto-akbudak.github.io/notlar/efatura-xml-dogrulama.html)
+
 ## Kaynak ve lisans
 
 - Kural seti: Gelir İdaresi Başkanlığı, [e-Belge kılavuzları ve paketleri](https://ebelge.gib.gov.tr). Paket sürümleri ve SHA-256 özetleri efatura-kontrol'ün [KAYNAKLAR.md](https://github.com/BerkantACUN/efatura-kontrol/blob/main/KAYNAKLAR.md) dosyasında.
